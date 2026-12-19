@@ -3,308 +3,279 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Saya</title>
+    <title>Rajwa Aulia Amrulloh, UI/UX designer</title>
+    <meta name="description" content="Portofolio Rajwa Aulia Amrulloh (Raul), UI/UX designer dari Sidoarjo.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- Particles Background -->
-    <div id="particles-js"></div>
-    <!-- Navbar -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="logo">raul's portofolio.</div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#skills">Expertise</a></li>
-                <li><a href="#projects">Project</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+    <header class="hero" id="home">
+        <nav class="nav wrap" aria-label="Utama">
+            <a class="nav-name" href="#home">Raul</a>
+            <a href="#project">Project</a>
+            <a href="#pkl">PKL</a>
+            <a href="#prestasi">Prestasi</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+        <img class="hero-photo" src="hero-awan.webp" width="1500" height="2667" alt="Siluet Raul berdiri di puncak, menghadap lautan awan dan matahari di ufuk">
+        <div class="hero-text wrap">
+            <h1><span>Rajwa </span><span>Aulia </span><span>Amrulloh</span></h1>
+            <p>Saya merancang antarmuka website dan aplikasi yang fungsional, mudah digunakan, dan nyaman dipandang.</p>
+            <div class="actions">
+                <a class="btn" href="#project">Lihat project</a>
+                <a class="btn btn-plain" href="https://drive.google.com/file/d/1XoW9dl_cfRiUA7VYWFyUgKAai4l1nil4/view" target="_blank" rel="noopener">Buka CV</a>
+            </div>
         </div>
-    </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <div class="hero-main">
-                <div class="hero-image">
-                    <div class="image-wrapper">
-                        <img src="aku.jpg" alt="Profile">
-                        <div class="image-glow"></div>
+    <main>
+        <section class="paper" id="project">
+            <div class="wrap section">
+            <h2>Project</h2>
+
+            <article class="project project-wide">
+                <div class="stage stage-jajanan"><img src="jajan.png" width="1897" height="908" loading="lazy" alt="Halaman produk Jajanan Delta dengan kolom pencarian dan daftar jajanan"></div>
+                <div class="project-text">
+                    <h3>Jajanan Delta</h3>
+                    <div>
+                        <p>Website company profile untuk UMKM jajanan tradisional Sidoarjo. Pengunjung bisa mencari jajanan dan melihat asal, harga, serta penilaiannya dalam satu halaman.</p>
+                        <p class="role">My Role : UI Design</p>
+                        <p class="tools">Figma, HTML, CSS, JavaScript</p>
+                        <div class="actions">
+                            <a class="btn btn-icon" href="https://jajanandelta.netlify.app/" target="_blank" rel="noopener">
+                                <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c5.500 6 5.500 14 0 20M12 2c-5.500 6-5.500 14 0 20"/></svg>
+                                Buka website
+                            </a>
+                            <a class="btn btn-plain btn-icon" href="https://www.figma.com/design/TfeibbavCVS7z9TDcYUg5i/UMKM-Jajanan-Deltaa?node-id=16-2" target="_blank" rel="noopener">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f24e1e" d="M8 0h4v8H8a4 4 0 0 1 0-8z"/><path fill="#ff7262" d="M12 0h4a4 4 0 0 1 0 8h-4z"/><path fill="#a259ff" d="M8 8h4v8H8a4 4 0 0 1 0-8z"/><circle fill="#1abcfe" cx="16" cy="12" r="4"/><path fill="#0acf83" d="M8 16h4v4a4 4 0 1 1-4-4z"/></svg>
+                                Lihat desain
+                            </a>
+                        </div>
                     </div>
                 </div>
-                <div class="hero-text">
-                    <p class="greeting">Hi, I'm </p>
-                    <h1 class="typed-name"><span id="typed"></span></h1>
-                    <p class="subtitle">Front End Developer & UI/UX Designer</p>
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-secondary">See Project</a>
+            </article>
+
+            <article class="project project-wide">
+                <div class="stage stage-hikely"><img src="hikely.webp" width="2400" height="1275" loading="lazy" alt="Empat layar aplikasi Hikely: beranda, daftar perlengkapan, alat bantu, dan panduan keselamatan"></div>
+                <div class="project-text">
+                    <h3>Hikely</h3>
+                    <div>
+                        <p>Aplikasi pendamping untuk pendaki pemula. Pengguna memilih tingkat kesulitan, durasi, dan cuaca untuk mendapat daftar perlengkapan. Kontak darurat dan panduan keselamatan ada di aplikasi yang sama.</p>
+                        <p class="role">My Role : UI Design</p>
+                        <p class="tools">Figma, React Native</p>
+                        <div class="actions">
+                            <a class="btn btn-icon" href="https://www.figma.com/design/vht7hC46HxC0pTgg48LexF/Hikely" target="_blank" rel="noopener">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f24e1e" d="M8 0h4v8H8a4 4 0 0 1 0-8z"/><path fill="#ff7262" d="M12 0h4a4 4 0 0 1 0 8h-4z"/><path fill="#a259ff" d="M8 8h4v8H8a4 4 0 0 1 0-8z"/><circle fill="#1abcfe" cx="16" cy="12" r="4"/><path fill="#0acf83" d="M8 16h4v4a4 4 0 1 1-4-4z"/></svg>
+                                Lihat desain
+                            </a>
+                            <a class="btn btn-plain btn-icon" href="https://github.com/raullawl/hikely-1" target="_blank" rel="noopener">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.200.5-2.300 1.300-3.100-.2-.4-.6-1.600 0-3.200 0 0 1-.3 3.400 1.200a11.500 11.500 0 0 1 6 0c2.300-1.500 3.300-1.200 3.300-1.200.7 1.600.200 2.800.1 3.200.8.8 1.300 1.900 1.300 3.200 0 4.600-2.800 5.600-5.500 5.900.5.400.9 1 .9 2.200v3.300c0 .300.1.700.8.600A12 12 0 0 0 12 .5z"/></svg>
+                                Lihat kode
+                            </a>
+                        </div>
                     </div>
-                    <div class="hero-social">
-                        <a href="https://wa.me/6281234567890" class="hero-social-link" title="WhatsApp" target="_blank">
-                            <i class="fab fa-whatsapp"></i>
+                </div>
+            </article>
+
+            <div class="project-pair">
+                <article class="project">
+                    <div class="stage stage-senandika"><img src="senandika-web.webp" width="2000" height="1140" loading="lazy" alt="Halaman depan website Senandika dengan judul Memahami dan Menjaga Kesehatan Mental"></div>
+                    <h3>Senandika</h3>
+                    <p>Website kesehatan mental yang menyediakan ruang edukasi.</p>
+                    <p class="role">My Role : UI Design</p>
+                    <p class="tools">HTML, CSS, PHP, Laravel</p>
+                    <div class="actions">
+                        <a class="btn btn-icon" href="https://raul-senandika.netlify.app/" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c5.500 6 5.500 14 0 20M12 2c-5.500 6-5.500 14 0 20"/></svg>
+                            Buka website
                         </a>
-                        <a href="https://www.linkedin.com/in/rajwa-aulia-amrulloh-7840b42b8/" class="hero-social-link" title="LinkedIn" target="_blank">
-                            <i class="fab fa-linkedin"></i>
+                        <a class="btn btn-plain btn-icon" href="https://github.com/raullawl/senandika" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.200.5-2.300 1.300-3.100-.2-.4-.6-1.600 0-3.200 0 0 1-.3 3.400 1.200a11.500 11.500 0 0 1 6 0c2.300-1.500 3.300-1.200 3.300-1.200.7 1.600.200 2.800.1 3.200.8.8 1.300 1.900 1.300 3.200 0 4.600-2.800 5.600-5.500 5.900.5.400.9 1 .9 2.200v3.300c0 .300.1.700.8.600A12 12 0 0 0 12 .5z"/></svg>
+                            Lihat kode
                         </a>
-                        <a href="https://github.com/raullawl" class="hero-social-link" title="GitHub" target="_blank">
-                            <i class="fab fa-github"></i>
+                    </div>
+                </article>
+                <article class="project">
+                    <div class="stage stage-bakelicious"><img src="bakelicious-web.webp" width="2000" height="1140" loading="lazy" alt="Halaman depan website toko roti Bakelicious"></div>
+                    <h3>Bakelicious</h3>
+                    <p>Toko online untuk bakery, dengan pilihan roti dan kue segar.</p>
+                    <p class="role">My Role : UI Design</p>
+                    <p class="tools">Figma, PHP, Laravel</p>
+                    <div class="actions">
+                            <a class="btn btn-icon" href="https://raul-bakelicious.netlify.app/" target="_blank" rel="noopener">
+                                <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c5.500 6 5.500 14 0 20M12 2c-5.500 6-5.500 14 0 20"/></svg>
+                                Buka website
+                            </a>
+                        <a class="btn btn-plain btn-icon" href="https://www.figma.com/design/DnZ1JjppX1e1n89UlC0Epm/Bakelicious?node-id=59799-781" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f24e1e" d="M8 0h4v8H8a4 4 0 0 1 0-8z"/><path fill="#ff7262" d="M12 0h4a4 4 0 0 1 0 8h-4z"/><path fill="#a259ff" d="M8 8h4v8H8a4 4 0 0 1 0-8z"/><circle fill="#1abcfe" cx="16" cy="12" r="4"/><path fill="#0acf83" d="M8 16h4v4a4 4 0 1 1-4-4z"/></svg>
+                            Lihat desain
                         </a>
-                        <a href="https://www.instagram.com/rajwaamrulloh/" class="hero-social-link" title="Instagram" target="_blank">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="https://drive.google.com/file/d/1XoW9dl_cfRiUA7VYWFyUgKAai4l1nil4/view?usp=drive_link" class="hero-social-link" title="Download CV" download>
-                            <i class="fas fa-download"></i>
-                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <article class="project project-wide project-last">
+                <div class="stage stage-rizza"><img src="rizza-web.webp" width="2000" height="1231" loading="lazy" alt="Halaman depan website travel PT Rizza Jaya Abadi dengan foto pantai dan gunung saat matahari terbenam"></div>
+                <div class="project-text">
+                    <h3>PT Rizza Jaya Abadi</h3>
+                    <div>
+                        <p>Sistem pemesanan dan operasional perusahaan travel, mencakup jadwal keberangkatan, transaksi, dan laporan.</p>
+                        <p class="role">My Role : UI Design</p>
+                        <p class="tools">Figma, HTML, CSS, JavaScript, Laravel</p>
+                        <div class="actions">
+                            <a class="btn btn-icon" href="https://raul-rizza.netlify.app/" target="_blank" rel="noopener">
+                                <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c5.500 6 5.500 14 0 20M12 2c-5.500 6-5.500 14 0 20"/></svg>
+                                Buka website
+                            </a>
+                            <a class="btn btn-plain btn-icon" href="https://www.figma.com/design/RK4kg4Eb1uh1QDvN0V59rT/dtp-kolep?node-id=309-130" target="_blank" rel="noopener">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f24e1e" d="M8 0h4v8H8a4 4 0 0 1 0-8z"/><path fill="#ff7262" d="M12 0h4a4 4 0 0 1 0 8h-4z"/><path fill="#a259ff" d="M8 8h4v8H8a4 4 0 0 1 0-8z"/><circle fill="#1abcfe" cx="16" cy="12" r="4"/><path fill="#0acf83" d="M8 16h4v4a4 4 0 1 1-4-4z"/></svg>
+                                Lihat desain
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <div class="video-head">
+                <h3>Video selama PKL</h3>
+                <p>Cuplikan video promosi properti di Alfath Corp, saat saya menjadi video editor dan content talent.</p>
+            </div>
+            <div class="video-row">
+                <article class="project">
+                    <div class="stage stage-mediteran"><video src="video-mediteran.mp4" poster="video-mediteran.webp" width="432" height="768" muted loop playsinline controls preload="none" aria-label="Cuplikan video The Mediteran tanpa suara"></video></div>
+                    <h3>The Mediteran</h3>
+                    <p>Video sinematik vila, dari lahan kosong sampai ruang per ruang.</p>
+                    <p class="tools">Video editing, Remotion</p>
+                </article>
+                <article class="project">
+                    <div class="stage stage-avara"><video src="video-avara.mp4" poster="video-avara.webp" width="432" height="768" muted loop playsinline controls preload="none" aria-label="Cuplikan video The Avara tanpa suara"></video></div>
+                    <h3>The Avara</h3>
+                    <p>Pengenalan fasilitas dan pemandangan perumahan sebelum dibuka.</p>
+                    <p class="tools">Video editing, Remotion</p>
+                </article>
+                <article class="project">
+                    <div class="stage stage-zelenial"><video src="video-zelenial.mp4" poster="video-zelenial.webp" width="432" height="768" muted loop playsinline controls preload="none" aria-label="Cuplikan video Zelenial Coliving tanpa suara"></video></div>
+                    <h3>Zelenial Coliving</h3>
+                    <p>Video penjelasan sewa kelola kos, dengan visual buatan AI.</p>
+                    <p class="tools">Video editing, Remotion, AI visual</p>
+                </article>
+            </div>
+            <div class="video-row talent-row">
+                <article class="project">
+                    <div class="stage stage-alexandria"><video src="talent-alexandria.mp4" poster="talent-alexandria.webp" width="432" height="768" muted loop playsinline controls preload="none" aria-label="Cuplikan video Alexandria Cluster dengan Raul sebagai talent"></video></div>
+                    <div>
+                        <h3>Alexandria Cluster</h3>
+                        <p>Mengajak penonton keliling rumah siap huni, dari carport sampai ruang dalam, langsung di depan kamera.</p>
+                        <p class="role">My Role : Content Talent, Video Editor</p>
+                    </div>
+                </article>
+                <article class="project">
+                    <div class="stage stage-grandatika"><video src="talent-grandatika.mp4" poster="talent-grandatika.webp" width="432" height="768" muted loop playsinline controls preload="none" aria-label="Cuplikan video Grand Atika dengan Raul sebagai talent"></video></div>
+                    <div>
+                        <h3>Grand Atika</h3>
+                        <p>Membawakan tur rumah modern minimalis dengan gaya bicara santai khas video pendek.</p>
+                        <p class="role">My Role : Content Talent, Video Editor</p>
+                    </div>
+                </article>
+            </div>
+            </div>
+        </section>
+
+        <section class="internship paper" id="pkl">
+            <div class="wrap section">
+                <h2>Pengalaman PKL</h2>
+                <div class="award-main award-flip">
+                    <div class="cutout cutout-pkl">
+                        <img src="pkl.webp" width="1056" height="704" loading="lazy" alt="Raul bersama tim Alfath Corp">
+                    </div>
+                    <div>
+                        <img class="company" src="alfath.svg" width="1470" height="250" alt="Logo Alfath Corp">
+                        <h3>Content talent dan video editor di Alfath Corp</h3>
+                        <p>Saya membuat konten promosi properti untuk media sosial. Di Alexandria Cluster dan Grand Atika, saya ikut dari riset ide, naskah, dan tampil di depan kamera sampai mengedit dan mempublikasikan video. Untuk The Mediteran, The Avara, dan Zelenial Coliving, saya mengedit video dari bahan mentah sampai siap tayang.</p>
+                        <p class="date">Mei 2026 - Februari 2027</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2 class="section-title">Expertise</h2>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <i class="fab fa-html5"></i>
-                    <h3>HTML</h3>
-                </div>
-                <div class="skill-card">
-                    <i class="fab fa-css3-alt"></i>
-                    <h3>CSS</h3>
-                </div>
-                <div class="skill-card">
-                    <i class="fab fa-js"></i>
-                    <h3>JavaScript</h3>
-                </div>
-                <div class="skill-card">
-                    <i class="fab fa-figma"></i>
-                    <h3>Figma</h3>
-                </div>
-                <div class="skill-card">
-                    <i class="fas fa-palette"></i>
-                    <h3>Canva</h3>
-                </div>
-                <div class="skill-card">
-                    <i class="fas fa-pencil-ruler"></i>
-                    <h3>UI/UX Design</h3>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">Project</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="bake.png" alt="Project 1">
+        <section class="awards paper" id="prestasi">
+            <div class="wrap section">
+                <h2>Prestasi</h2>
+                <div class="award-main">
+                    <div class="cutout cutout-team">
+                        <img src="trisakti.webp" width="1539" height="940" loading="lazy" alt="Raul bersama para finalis Inception Summit, memegang papan hadiah Juara III">
                     </div>
-                    <div class="project-info">
-                        <h3>E-Commerce Website</h3>
-                        <p>Bakelicious adalah website bakery yang menyediakan berbagai pilihan roti dan kue segar dengan kualitas premium.</p>
-                        <div class="project-tags">
-                            <span>PHP</span>
-                            <span>Laravel</span>
-                            <span>Figma</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="sena.png" alt="Project 2">
-                    </div>
-                    <div class="project-info">
-                        <h3>Senandika</h3>
-                        <p>Website kesehatan mental yang menyediakan ruang edukasi.</p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>Laravel</span>
-                            <span>PHP</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="jajan.png" alt="Project 3">
-                    </div>
-                    <div class="project-info">
-                        <h3>Jajanan Delta</h3>
-                        <p>Website Company Profile UMKM yang bertujuan memajukan UMKM yang akan berbasis digital.
-</p>
-                        <div class="project-tags">
-                            <span>Figma</span>
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="tono.png" alt="Project 4">
-                    </div>
-                    <div class="project-info">
-                        <h3>Hartono</h3>
-                        <p>Re-Design Website Hartono</p>
-                        <div class="project-tags">
-                            <span>Figma</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="pp.png" alt="Project 5">
-                    </div>
-                    <div class="project-info">
-                        <h3>Hikely</h3>
-                        <p>Aplikasi pendamping untuk para pendaki pemula.</p>
-                        <div class="project-tags">
-                            <span>Figma</span>
-                            <span>ReactNative</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-        <div class="container">
-            <h2 class="section-title">Experience</h2>
-            <div class="experience-timeline">
-                <div class="experience-item">
-                    <div class="experience-date">September 2025 - Sekarang</div>
-                    <div class="experience-image">
-                        <img src="ndaki.jpg" alt="Experience 1">
-                    </div>
-                    <div class="experience-content">
-                        <h3>Komunitas Pendakian</h3>
-                        <h4>Hexatara People</h4>
-                        <p>Aktif sebagai anggota komunitas pendakian Hexatara People, berpartisipasi dalam berbagai kegiatan pendakian, pelatihan, dan aksi peduli lingkungan yang menumbuhkan kerja sama tim, kepemimpinan, serta kepedulian terhadap alam.</p>
-                    </div>
-                </div>
-                <div class="experience-item">
-                    <div class="experience-date">Maret 2025 - Sekarang</div>
-                    <div class="experience-image">
-                        <img src="masjid.png" alt="Experience 2">
-                    </div>
-                    <div class="experience-content">
-                        <h3>Panitia Tahfidz Camp</h3>
-                        <h4>Masjid An-Nur Muhammadiyah Sidoarjo</h4>
-                        <p>Berpartisipasi dalam Tahfidz Camp An-Nur Muhammadiyah Sidoarjo yang diadakan setiap tahun selama bulan Ramadhan, dengan kegiatan utama mengaji sesuai target hafalan, sahur dan buka puasa bersama, serta mengikuti berbagai aktivitas islami untuk memperkuat keimanan dan kebersamaan.</p>
-                    </div>
-                </div>
-                <div class="experience-item">
-                    <div class="experience-date">November 2025</div>
-                    <div class="experience-image">
-                        <img src="sakti.jpg" alt="Experience 3">
-                    </div>
-                    <div class="experience-content">
+                    <div>
                         <h3>Juara 3 Lomba Inception Web Development</h3>
-                        <h4>Universitas Trisakti</h4>
-                        <p>Meraih juara 3 dalam kompetisi Web Development tingkat nasional yang bertema Company Profile UMKM yang bertujuan memajukan UMKM yang akan berbasis digital.</p>
+                        <p>Kompetisi web development tingkat nasional di Universitas Trisakti, dengan tema company profile untuk memajukan UMKM berbasis digital.</p>
+                        <p class="date">November 2025</p>
                     </div>
                 </div>
-                <div class="experience-item">
-                    <div class="experience-date">Juli 2025</div>
-                    <div class="experience-image">
-                        <img src="11.png" alt="Experience 4">
+                <div class="award-main award-flip">
+                    <div class="cutout cutout-sija">
+                        <img src="sija.webp" width="1418" height="930" loading="lazy" alt="Raul dan kelompoknya memegang sertifikat dan hadiah kelompok terbaik">
                     </div>
-                    <div class="experience-content">
-                        <h3>Terbaik 1 dalam Internalisasi Sija</h3>
-                        <h4>SMK Telkom Sidoarjo</h4>
-                        <p>Meraih predikat Terbaik 1 dalam Pameran dan Ideate Project Internalisasi Sija melalui pengembangan ide inovatif dan implementasi project yang berfokus pada solusi teknologi.</p>
-                    </div>
-                </div>
-                <div class="experience-item">
-                    <div class="experience-date">Mei 2025</div>
-                    <div class="experience-image">
-                        <img src="telu.jpg" alt="Experience 5">
-                    </div>
-                    <div class="experience-content">
-                        <h3>East Java Student Leader Summit Vol.2</h3>
-                        <h4>Telkom University</h4>
-                        <p>Mengikuti seminar East Java Student Leader Summit Vol.2 yang diselenggarakan oleh Telkom University, dengan fokus pada pengembangan kepemimpinan, kolaborasi, dan wawasan mahasiswa se-Jawa Timur</p>
+                    <div>
+                        <h3>Terbaik 1 Internalisasi SIJA</h3>
+                        <p>Pameran dan ideate project di SMK Telkom Sidoarjo, dengan ide dan project yang berfokus pada solusi teknologi.</p>
+                        <p class="date">Juli 2025</p>
                     </div>
                 </div>
-                <div class="experience-item">
-                    <div class="experience-date">Oktober 2024</div>
-                    <div class="experience-image">
-                        <img src="sertif.png" alt="Experience 6">
-                    </div>
-                    <div class="experience-content">
-                        <h3>Sertifikasi UJI KEMAHIRAN BAHASA INDONESIA</h3>
-                        <h4>Badan Pengembangan dan Pembinaan Bahasa</h4>
-                        <p>Mengikuti Uji Kemahiran Berbahasa Indonesia (UKBI) sebagai standar pengukuran kompetensi berbahasa Indonesia secara lisan maupun tulisan sesuai kaidah yang berlaku.</p>
-                    </div>
-                </div>
+                <ul class="award-list">
+                    <li>
+                        <h3>East Java Student Leader Summit Vol. 2</h3>
+                        <p>Peserta seminar kepemimpinan dan kolaborasi di Telkom University.</p>
+                        <p class="date">Mei 2025</p>
+                    </li>
+                    <li>
+                        <h3>Uji Kemahiran Berbahasa Indonesia</h3>
+                        <p>Peringkat Madya dari Badan Pengembangan dan Pembinaan Bahasa.</p>
+                        <p class="date">Oktober 2024</p>
+                    </li>
+                </ul>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <h3>Frontend Developer & UI/UX Designer</h3>
-                    <p>Passionate frontend developer and UI/UX designer with expertise in creating beautiful, responsive, and user-friendly web interfaces. I specialize in transforming design concepts into pixel-perfect, interactive experiences.</p>
-                    <p>With a strong foundation in modern frontend technologies and design principles, I focus on delivering seamless user experiences that combine aesthetic appeal with functional excellence.</p>
-                    <div class="about-info">
-                        <div class="info-item">
-                            <i class="fas fa-envelope"></i>
-                            <span>rajwaaulia11@gmail.com</span>
-                        </div>
-                        <div class="info-item">
-                            <i class="fas fa-phone"></i>
-                            <span>+62 877-2235-9565</span>
-                        </div>
-                        <div class="info-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Sekardangan, Sidoarjo, Jawa Timur</span>
-                        </div>
-                    </div>
-                </div>
+        <section class="paper" id="tentang">
+            <div class="wrap section about">
+            <div class="cutout">
+                <img src="raul.webp" width="780" height="1165" loading="lazy" alt="Raul memakai kacamata hitam dan jaket gunung">
             </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-content-center">
-                <h3>Let's Work Together</h3>
-                <div class="social-links">
-                    <a href="https://wa.me/6281234567890" class="social-link" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-                    <a href="https://www.instagram.com/rajwaamrulloh/" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
-                    <a href="https://www.linkedin.com/in/rajwa-aulia-amrulloh-7840b42b8/" class="social-link" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://github.com/raullawl" class="social-link" title="GitHub"><i class="fab fa-github"></i></a>
-                </div>
+            <div>
+                <h2>Tentang saya</h2>
+                <p class="lead">Saya Rajwa Aulia Amrulloh, akrab disapa Raul, siswa SMK Telkom Sidoarjo. Saya memiliki minat di bidang desain UI/UX, khususnya merancang antarmuka website dan aplikasi yang jelas, rapi, dan mudah digunakan.</p>
+                <p>Di luar bidang desain, saya aktif mendaki bersama komunitas Hexatara People dan pernah menjadi panitia Tahfidz Camp di Masjid An-Nur Muhammadiyah Sidoarjo.</p>
+                <dl>
+                    <div><dt>Desain</dt><dd>UI/UX design, Figma, Canva</dd></div>
+                    <div><dt>Web</dt><dd>HTML, CSS, JavaScript, PHP, Laravel</dd></div>
+                    <div><dt>Aplikasi</dt><dd>React Native</dd></div>
+                </dl>
             </div>
-        </div>
-    </section>
+            </div>
+        </section>
+    </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Rajwa Aulia Amrulloh. All rights reserved.</p>
+    <footer class="contact paper" id="kontak">
+        <div class="wrap section">
+            <h2>Punya tampilan yang mau dirancang?</h2>
+            <p>Ceritakan lewat WhatsApp atau email.</p>
+            <div class="actions">
+                <a class="btn" href="https://wa.me/6287722359565" target="_blank" rel="noopener">Chat WhatsApp</a>
+                <a class="btn btn-plain" href="mailto:rajwaaulia11@gmail.com">rajwaaulia11@gmail.com</a>
+            </div>
+            <div class="contact-end">
+                <p>&copy; 2026 Rajwa Aulia Amrulloh, Sidoarjo</p>
+                <p class="social">
+                    <a href="https://www.linkedin.com/in/rajwa-aulia-amrulloh-7840b42b8/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.450 20.450h-3.560v-5.570c0-1.330-.020-3.040-1.850-3.040-1.850 0-2.140 1.450-2.140 2.940v5.670H9.350V9h3.410v1.560h.050c.480-.900 1.640-1.850 3.370-1.850 3.600 0 4.270 2.370 4.270 5.460zM5.340 7.430a2.060 2.060 0 1 1 0-4.130 2.060 2.060 0 0 1 0 4.130zM7.120 20.450H3.550V9h3.570zM22.220 0H1.770C.790 0 0 .770 0 1.730v20.540C0 23.230.790 24 1.770 24h20.450c.980 0 1.780-.770 1.780-1.730V1.730C24 .770 23.200 0 22.220 0z"/></svg></a>
+                    <a href="https://github.com/raullawl" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.200.5-2.300 1.300-3.100-.2-.4-.6-1.600 0-3.200 0 0 1-.3 3.400 1.200a11.500 11.500 0 0 1 6 0c2.300-1.500 3.300-1.200 3.300-1.200.7 1.600.200 2.800.1 3.200.8.8 1.300 1.900 1.300 3.200 0 4.600-2.800 5.600-5.500 5.900.5.400.9 1 .9 2.200v3.300c0 .300.1.700.8.600A12 12 0 0 0 12 .5z"/></svg></a>
+                    <a href="https://www.instagram.com/rajwaamrulloh/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.200"><rect x="1.500" y="1.500" width="21" height="21" rx="6"/><circle cx="12" cy="12" r="4.800"/><circle cx="18" cy="6" r="1.400" fill="currentColor" stroke="none"/></svg></a>
+                </p>
+            </div>
         </div>
     </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-    <script src="script.js"></script>
+    <script src="video.js"></script>
 </body>
 </html>
