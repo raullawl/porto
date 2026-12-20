@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hikely, teman persiapan mendaki</title>
+    <meta name="description" content="Pilih kesulitan, durasi, dan cuaca, lalu dapatkan daftar barang bawaan untuk mendaki. Ada cuaca gunung, kalkulator bekal, dan panduan keselamatan.">
+    <meta name="theme-color" content="#2e7d32">
+    <link rel="icon" href="ikon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <svg hidden>
+        <symbol id="i-ringan" viewBox="0 0 24 24"><path d="M5 19c0-9 5-14 15-14 0 10-5 15-12 13M5 21c1-5 4-8 9-10"/></symbol>
+        <symbol id="i-sedang" viewBox="0 0 24 24"><path d="M12 3v18M5 5h11l3 2.500L16 10H5zM19 12H9l-3 2.500L9 17h10z"/></symbol>
+        <symbol id="i-berat" viewBox="0 0 24 24"><path d="M2 20 10 5l5 9 2-3 5 9zM7.500 10l2.500 2 2-2"/></symbol>
+        <symbol id="i-cerah" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.500"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.400 1.400M17.600 17.600 19 19M5 19l1.400-1.400M17.600 6.400 19 5"/></symbol>
+        <symbol id="i-malam" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 1 1 9.500 4 7 7 0 0 0 20 14.500z"/></symbol>
+        <symbol id="i-dingin" viewBox="0 0 24 24"><path d="M12 2v20M3.300 7l17.400 10M20.700 7 3.300 17M9 3.500 12 6l3-2.500M9 20.500 12 18l3 2.500"/></symbol>
+        <symbol id="i-hujan" viewBox="0 0 24 24"><path d="M7 15a4.500 4.500 0 0 1 .5-9A6 6 0 0 1 19 8a3.600 3.600 0 0 1-1 7zM8 18l-1 3M13 18l-1 3M18 18l-1 3"/></symbol>
+        <symbol id="i-rumah" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5.500 9.500V20h13V9.500M10 20v-6h4v6"/></symbol>
+        <symbol id="i-alat" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M8 15a7 7 0 1 1 8 0z"/></symbol>
+        <symbol id="i-aman" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.400 9 8 11 4.600-2 8-6 8-11V5zM8.500 12l2.500 2.500L16 9.500"/></symbol>
+        <symbol id="i-telepon" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+        <symbol id="i-centang" viewBox="0 0 24 24"><path d="M5 12.500 10 17.500 19.500 7"/></symbol>
+    </svg>
+
+    <header class="header">
+        <a class="logo" href="#beranda"><img src="ikon.svg" width="36" height="36" alt="">Hikely</a>
+        <nav aria-label="Menu utama">
+            <a href="#beranda"><svg class="ikon"><use href="#i-rumah"/></svg>Checklist</a>
+            <a href="#alat"><svg class="ikon"><use href="#i-alat"/></svg>Alat bantu</a>
+            <a href="#keselamatan"><svg class="ikon"><use href="#i-aman"/></svg>Keselamatan</a>
+            <a href="#darurat"><svg class="ikon"><use href="#i-telepon"/></svg>Darurat</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="beranda">
+            <div class="scene">
+                <svg viewBox="0 0 1400 800" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+                    <g class="clear">
+                        <circle cx="1180" cy="170" r="62" fill="#ffd35c"/>
+                        <circle cx="1180" cy="170" r="92" fill="#ffd35c" opacity=".28"/>
+                    </g>
+                    <g class="clouds" fill="#fff">
+                        <path opacity=".85" d="M700 210a34 34 0 0 1 6-67 52 52 0 0 1 98-12 42 42 0 0 1 22 79z"/>
+                        <path opacity=".7" d="M1190 300a28 28 0 0 1 4-55 44 44 0 0 1 83-10 35 35 0 0 1 20 65z"/>
+                        <path opacity=".6" d="M480 320a24 24 0 0 1 4-47 38 38 0 0 1 71-8 30 30 0 0 1 16 55z"/>
+                    </g>
+                    <path class="far" d="M0 800V520L160 400l130 90 170-170 150 150 110-70 130 110 180-190 170 170 100-70 100 80v300z"/>
+                    <g class="mount">
+                        <path class="peak" d="M330 800C520 690 640 560 740 450C820 360 890 240 960 190C1030 240 1080 350 1180 450C1270 540 1370 620 1500 690V800z"/>
+                        <path class="shade" d="M960 190C1030 240 1080 350 1180 450C1270 540 1370 620 1500 690V800H1120C1180 690 1090 620 1070 540C1050 460 1020 420 1010 350C1000 290 985 240 960 190z"/>
+                        <path class="snowcap" d="M960 190C1000 217 1030 265 1062 314L1020 296 996 330 958 292 926 336 900 306 870 322C902 265 930 211 960 190z"/>
+                        <path class="trail" d="M700 780C800 745 930 740 1030 705S1130 635 1040 600S830 565 865 505S1045 470 1020 420S905 385 925 340S985 270 960 198"/>
+                    </g>
+                    <g class="flag"><path d="M0 0v-46" stroke="#5d4037" stroke-width="5" stroke-linecap="round"/><path d="M1-46 36-34 1-21z" fill="#f44336"/></g>
+                    <g class="tent"><path d="M-46 0 0-58 46 0z" fill="#ff9800"/><path d="M-13 0 0-58 15 0z" fill="#5d4037"/></g>
+                    <path class="near" d="M0 800V730C180 660 360 690 520 730S900 790 1080 745S1300 700 1400 715V800z"/>
+                    <g class="trees">
+                        <path d="M1210 760l34-92 34 92zM1268 766l40-118 40 118zM1336 772l30-84 30 84zM560 770l26-70 26 70zM604 780l32-92 32 92z"/>
+                    </g>
+                    <g class="hiker">
+                        <circle cy="-54" r="10" fill="#f7b58a"/>
+                        <path d="M-11-57a11 11 0 0 1 22 0z" fill="#f44336"/>
+                        <rect x="-19" y="-43" width="13" height="23" rx="5" fill="#ff9800"/>
+                        <path d="M-5-42H7l3 24H-7z" fill="#1c3d6e"/>
+                        <path d="M-3-18-7 0M5-18 9 0M7-36 18-24M18-32 20 0" fill="none" stroke="#1d2a20" stroke-width="5" stroke-linecap="round"/>
+                    </g>
+                    <g class="rain" stroke="#dcebff" stroke-width="4" stroke-linecap="round"></g>
+                    <g class="snow" fill="#fff"></g>
+                </svg>
+                <p class="status" role="status"></p>
+            </div>
+
+            <div class="panel">
+                <h1>Mau naik gunung? Cek dulu bawaanmu.</h1>
+                <form class="picker">
+                    <fieldset>
+                        <legend>Tingkat kesulitan</legend>
+                        <label><input type="radio" name="level" value="ringan"><span><svg class="ikon"><use href="#i-ringan"/></svg>Ringan</span></label>
+                        <label><input type="radio" name="level" value="sedang"><span><svg class="ikon"><use href="#i-sedang"/></svg>Sedang</span></label>
+                        <label><input type="radio" name="level" value="berat"><span><svg class="ikon"><use href="#i-berat"/></svg>Berat</span></label>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Durasi pendakian</legend>
+                        <label><input type="radio" name="durasi" value="sehari"><span><svg class="ikon"><use href="#i-cerah"/></svg>1 hari</span></label>
+                        <label><input type="radio" name="durasi" value="menginap"><span><svg class="ikon"><use href="#i-malam"/></svg>Multi-hari</span></label>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Kondisi cuaca</legend>
+                        <label><input type="radio" name="cuaca" value="cerah"><span><svg class="ikon"><use href="#i-cerah"/></svg>Cerah</span></label>
+                        <label><input type="radio" name="cuaca" value="dingin"><span><svg class="ikon"><use href="#i-dingin"/></svg>Dingin</span></label>
+                        <label><input type="radio" name="cuaca" value="hujan"><span><svg class="ikon"><use href="#i-hujan"/></svg>Hujan</span></label>
+                    </fieldset>
+                    <p class="hint">Pilih ketiganya, daftar barangmu langsung muncul di sini.</p>
+                </form>
+                <div class="result" hidden>
+                    <h2>Yang perlu dibawa</h2>
+                    <ul class="items"></ul>
+                    <p class="tip"></p>
+                    <button class="btn" type="button" id="simpan">Simpan pendakian</button>
+                </div>
+                <p class="saved" role="status"></p>
+            </div>
+        </section>
+
+        <section class="log" aria-labelledby="catatan">
+            <div class="wrap">
+                <h2 id="catatan">Catatan pendakianmu</h2>
+                <dl>
+                    <div><dt>Kesiapan</dt><dd id="kesiapan"></dd></div>
+                    <div><dt>Level</dt><dd id="level"></dd></div>
+                    <div><dt>Pendakian</dt><dd id="jumlah"></dd></div>
+                </dl>
+                <p id="saran"></p>
+                <button class="text-btn" type="button" id="reset" hidden>Hapus catatan</button>
+            </div>
+        </section>
+
+        <section class="tools" id="alat">
+            <div class="wrap">
+                <h2>Alat bantu sebelum berangkat</h2>
+                <div class="tools-grid">
+                    <article class="weather">
+                        <h3><label for="gunung">Cuaca di puncak</label></h3>
+                        <select id="gunung"></select>
+                        <div class="weather-now" aria-live="polite"></div>
+                        <button class="btn btn-light" type="button" id="pakai" hidden></button>
+                        <p class="source">Perkiraan dari <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>. Tetap cek status jalur di pos pendakian.</p>
+                    </article>
+                    <article>
+                        <h3><label for="jam">Kalori dan air</label></h3>
+                        <p class="range-label">Mendaki selama <output for="jam" id="jam-teks"></output></p>
+                        <input type="range" id="jam" min="1" max="12" value="6">
+                        <dl class="calc" id="kalori"></dl>
+                    </article>
+                    <article>
+                        <h3><label for="km">Waktu tempuh</label></h3>
+                        <p class="range-label">Panjang jalur <output for="km" id="km-teks"></output></p>
+                        <input type="range" id="km" min="1" max="20" value="8">
+                        <dl class="calc" id="waktu"></dl>
+                        <p class="note">Sudah ditambah 30% untuk istirahat.</p>
+                    </article>
+                    <article class="kit">
+                        <h3>Tas darurat</h3>
+                        <ul>
+                            <li>Peluit darurat</li><li>Kotak P3K lengkap</li><li>Headlamp dan baterai cadangan</li><li>Air minum ekstra 2 liter</li><li>Selimut darurat</li><li>Power bank dan kabel</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="safety" id="keselamatan">
+            <div class="wrap">
+                <img src="jalur.webp" width="1200" height="1120" loading="lazy" alt="Pendaki berdiri di punggungan gunung, melihat rombongan di jalur dan lautan awan">
+                <div>
+                    <h2>Keselamatan dan etika</h2>
+                    <div class="guides"></div>
+                    <p class="warning">Jangan ragu membatalkan atau mengubah rencana kalau kondisinya tidak memungkinkan. Gunungnya tetap ada di sana.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="emergency" id="darurat">
+            <div class="wrap">
+                <h2>Kontak darurat</h2>
+                <ul>
+                    <li><a href="tel:115"><b>115</b>Basarnas<small>Pencarian dan penyelamatan</small></a></li>
+                    <li><a href="tel:119"><b>119</b>Ambulans<small>Darurat medis</small></a></li>
+                    <li><a href="tel:110"><b>110</b>Polisi<small>Keamanan dan laporan</small></a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="wrap">Hikely, project desain UI oleh <a href="../">Rajwa Aulia Amrulloh</a>. Catatanmu hanya tersimpan di perangkat ini.</p>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
